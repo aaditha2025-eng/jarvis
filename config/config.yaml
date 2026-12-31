@@ -1,0 +1,59 @@
+# JARVIS Configuration
+system:
+  hotkey: "Control+Space"
+  fps_cap: 60
+  performance_mode: false # Set to true to drop particles to 6000 and disable bloom
+  server_host: "127.0.0.1"
+  server_port: 8765
+
+visuals:
+  colors:
+    primary: "#FFB000"      # Bright amber
+    secondary: "#FF7A00"    # Deep amber/orange
+    glow: "#FFAA22"
+    background: "#000000"
+    hud_accent: "#FF9500"
+    dim: "#553300"
+  particles:
+    standard_count: 12000
+    performance_count: 6000
+    bloom_strength: 1.5
+    bloom_radius: 0.8
+    bloom_threshold: 0.1
+
+llm:
+  endpoint: "http://localhost:11434"
+  model: "qwen2.5:3b"
+  stream: true
+  system_prompt: >
+    You are JARVIS, a calm, concise, and slightly formal AI assistant for Windows 11.
+    Respond in maximum 2 sentences unless the user explicitly asks for more detail.
+    Maintain high composure, intelligence, and helpfulness.
+
+stt:
+  model_size: "base.en"
+  device: "cpu"
+  compute_type: "int8"
+  energy_threshold: 0.015
+  silence_duration_seconds: 1.2
+  sample_rate: 16000
+
+tts:
+  model_path: "models/piper/en_US-lessac-medium.onnx"
+  config_path: "models/piper/en_US-lessac-medium.onnx.json"
+  sample_rate: 22050
+  speaking_rate: 1.05
+
+actions:
+  whitelist_apps:
+    chrome: "chrome"
+    browser: "chrome"
+    vscode: "code"
+    "vs code": "code"
+    code: "code"
+    notepad: "notepad"
+    spotify: "spotify"
+    explorer: "explorer"
+    "file explorer": "explorer"
+    terminal: "wt"
+    calculator: "calc"
