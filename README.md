@@ -1,8 +1,11 @@
 # JARVIS: Local Desktop AI Assistant for Windows 11
 
-A fully local, offline AI assistant inspired by Iron Man's JARVIS, designed specifically for Windows 11. It features a Three.js holographic amber particle HUD, fast speech-to-text with Voice Activity Detection, local rule-based intent routing, token-streamed Ollama inference, sentence-level neural TTS with Piper, and live audio-amplitude reactive visuals.
+> **Status:** In Development — some workflows (including live Ollama fallback when unavailable on the host machine and physical microphone capture checks) remain unverified.
 
-![JARVIS Amber Orb & HUD](ui/src-tauri/icons/icon.ico)
+A local Windows 11 desktop voice assistant featuring a Three.js amber particle HUD, speech-to-text with Voice Activity Detection (`faster-whisper`), deterministic rule-based intent routing, optional local Ollama streaming inference, Piper neural TTS, and audio-amplitude-reactive visuals.
+
+## Notes on Repository Contents
+Local model weights (`models/`), virtual environments (`venv/`), runtime logs (`logs/`), and capture media (`portfolio-media/`) are excluded via `.gitignore`. Run `setup.ps1` to download/configure local dependencies and models on your machine.
 
 ---
 
@@ -211,6 +214,11 @@ JARVIS logs latency at each stage to both the console and `logs/latency.log`:
 - **Total**: End-to-end turnaround time.
 
 Click the **LATENCY METRICS** button in the HUD diagnostics panel to toggle the live breakdown display.
+
+---
+
+## AI-Assisted Development
+This project was developed with AI assistance from Google Antigravity and Codex.
 
 ---
 
